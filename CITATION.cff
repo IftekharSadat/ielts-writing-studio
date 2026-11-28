@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "IELTS Writing Studio"
+abstract: "Interactive IELTS Writing lessons and timed practice built with HTML5 by LearnersCare."
+type: software
+authors:
+  - family-names: "Iftekhar-Ur-Rahman"
+    given-names: "Syed"
+    orcid: "https://orcid.org/0009-0002-8414-8346"
+    affiliation: "LearnersCare Inc"
+repository-code: "https://github.com/IftekharSadat/ielts-writing-studio"
+url: "https://ielts.learnerscare.com/"
+keywords:
+  - "IELTS"
+  - "IELTS Writing"
+  - "English learning"
+  - "HTML5"
+  - "educational technology"
+  - "LearnersCare"
+preferred-citation:
+  type: article
+  title: "A Zero-Cost Interactive Education Framework: Empowering Educators Through HTML5, Open Cloud Infrastructure, and AI-Assisted Pedagogy"
+  authors:
+    - family-names: "Iftekhar-Ur-Rahman"
+      given-names: "Syed"
+      orcid: "https://orcid.org/0009-0002-8414-8346"
+      affiliation: "LearnersCare Inc"
+  doi: "10.5281/zenodo.24463390"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  notes: "Preprint"
