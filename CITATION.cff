@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "IELTS Writing Studio"
 abstract: "Interactive IELTS Writing lessons and timed practice built with HTML5 by LearnersCare."
 type: software
+license: MIT
 authors:
   - family-names: "Iftekhar-Ur-Rahman"
     given-names: "Syed"
