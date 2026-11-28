@@ -2,7 +2,28 @@
   "title": "IELTS Writing Studio",
   "description": "Interactive IELTS Writing lessons and timed practice built with HTML5 by LearnersCare.",
   "upload_type": "software",
-  "creators": [{"name": "Iftekhar-Ur-Rahman, Syed", "orcid": "0009-0002-8414-8346", "affiliation": "LearnersCare Inc"}],
-  "keywords": ["IELTS", "IELTS Writing", "English learning", "HTML5", "educational technology", "LearnersCare"],
-  "related_identifiers": [{"identifier": "10.5281/zenodo.24463390", "relation": "isDocumentedBy", "resource_type": "publication-preprint", "scheme": "doi"}]
+  "creators": [
+    {
+      "name": "Iftekhar-Ur-Rahman, Syed",
+      "orcid": "0009-0002-8414-8346",
+      "affiliation": "LearnersCare Inc"
+    }
+  ],
+  "keywords": [
+    "IELTS",
+    "IELTS Writing",
+    "English learning",
+    "HTML5",
+    "educational technology",
+    "LearnersCare"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24463390",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ],
+  "license": "MIT"
 }
