@@ -1,6 +1,6 @@
 # ielts-writing-studio
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24463390.svg)](https://doi.org/10.5281/zenodo.24463390) [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--8414--8346-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-8414-8346)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24635435.svg)](https://doi.org/10.5281/zenodo.24635435) [![Paper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24463390.svg)](https://doi.org/10.5281/zenodo.24463390) [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--8414--8346-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-8414-8346)
 
 IELTS Writing
 
@@ -11,3 +11,5 @@ This project is described in: Iftekhar-Ur-Rahman, S. (2026). *A Zero-Cost Intera
 Citation metadata: see [`CITATION.cff`](CITATION.cff).
 
 Author: Syed Iftekhar-Ur-Rahman, LearnersCare Inc ([learnerscare.com](https://learnerscare.com/))
+
+Software archive (all versions): https://doi.org/10.5281/zenodo.24635435
